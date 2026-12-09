@@ -1,0 +1,462 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #222;
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 260px;
+    background: #172554;
+    min-height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 25px 15px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 15px 35px;
+}
+
+.logo i {
+    font-size: 28px;
+}
+
+.menu {
+    list-style: none;
+}
+
+.menu li {
+    margin: 8px 0;
+}
+
+.menu li a {
+    color: #cbd5e1;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 18px;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.menu li a:hover,
+.menu li.active a {
+    background: #2563eb;
+    color: white;
+}
+
+.menu li a i {
+    width: 22px;
+    font-size: 17px;
+}
+
+.logout {
+    margin-top: 70px !important;
+}
+
+.logout a:hover {
+    background: #dc2626 !important;
+}
+
+
+/* MAIN CONTENT */
+
+.main-content {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+}
+
+
+/* TOPBAR */
+
+.topbar {
+    height: 85px;
+    background: white;
+    padding: 0 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.topbar h2 {
+    font-size: 25px;
+    color: #172554;
+}
+
+.topbar p {
+    color: #64748b;
+    margin-top: 5px;
+}
+
+.admin-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #2563eb;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.admin-profile small {
+    display: block;
+    color: #64748b;
+    margin-top: 3px;
+}
+
+
+/* CONTENT */
+
+.content {
+    padding: 30px 35px;
+}
+
+
+/* WELCOME BOX */
+
+.welcome-box {
+    background: linear-gradient(135deg, #2563eb, #172554);
+    color: white;
+    padding: 30px;
+    border-radius: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.welcome-box h1 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.welcome-box p {
+    color: #dbeafe;
+}
+
+.welcome-box i {
+    font-size: 80px;
+    opacity: 0.25;
+}
+
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+}
+
+.employee-card .card-icon {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.present-card .card-icon {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.absent-card .card-icon {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.salary-card .card-icon {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.card h3 {
+    font-size: 23px;
+    color: #172554;
+}
+
+.card p {
+    color: #64748b;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+
+/* SECTION TITLE */
+
+.section-title {
+    margin: 35px 0 18px;
+}
+
+.section-title h2 {
+    color: #172554;
+}
+
+
+/* QUICK ACTIONS */
+
+.quick-actions {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.action-box {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #172554;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.action-box:hover {
+    background: #2563eb;
+    color: white;
+    transform: translateY(-5px);
+}
+
+.action-box i {
+    font-size: 30px;
+}
+
+.action-box span {
+    font-weight: bold;
+}
+
+
+/* BOTTOM GRID */
+
+.bottom-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.dashboard-box {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.box-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.box-header h2 {
+    color: #172554;
+}
+
+.box-header i {
+    color: #2563eb;
+    font-size: 25px;
+}
+
+
+/* PROGRESS */
+
+.progress-item {
+    margin-bottom: 20px;
+}
+
+.progress-title {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #475569;
+}
+
+.progress {
+    height: 9px;
+    background: #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    border-radius: 10px;
+}
+
+.attendance-progress {
+    width: 85%;
+    background: #16a34a;
+}
+
+.salary-progress {
+    width: 70%;
+    background: #2563eb;
+}
+
+.employee-progress {
+    width: 90%;
+    background: #d97706;
+}
+
+
+/* TODAY INFO */
+
+.today-info h3 {
+    color: #2563eb;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.today-info p {
+    padding: 13px 0;
+    border-bottom: 1px solid #e5e7eb;
+    color: #475569;
+}
+
+.today-info i {
+    color: #16a34a;
+    margin-right: 10px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .quick-actions {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 70px;
+        padding: 20px 8px;
+    }
+
+    .logo span,
+    .menu li a {
+        font-size: 0;
+    }
+
+    .logo {
+        justify-content: center;
+        padding: 10px 0 35px;
+    }
+
+    .menu li a {
+        justify-content: center;
+    }
+
+    .menu li a i {
+        font-size: 20px;
+    }
+
+    .main-content {
+        margin-left: 70px;
+        width: calc(100% - 70px);
+    }
+
+    .topbar {
+        padding: 0 20px;
+    }
+
+    .content {
+        padding: 20px;
+    }
+
+    .welcome-box {
+        padding: 20px;
+    }
+
+    .welcome-box h1 {
+        font-size: 20px;
+    }
+
+    .welcome-box i {
+        font-size: 50px;
+    }
+
+    .bottom-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .cards,
+    .quick-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-profile {
+        display: none;
+    }
+
+}
